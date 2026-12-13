@@ -24,5 +24,6 @@ i'm often afk, so feel free to whisper me if you wanna talk! i might not notice 
 thanks for visiting my little corner of the internet!!
 
 hope you have a nice day, see ya!! =.=
-　☆彡　⋆｡˚ ☁︎ ˚｡⋆　☆彡
+
+ ☆彡　⋆｡˚ ☁︎ ˚｡⋆　☆彡
 </div>
